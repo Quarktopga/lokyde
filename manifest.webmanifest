@@ -1,0 +1,47 @@
+{
+  "name": "Lokyde",
+  "short_name": "Lokyde",
+  "id": "/index.html",
+  "description": "Gestion des salles, membres et réservations pour organisations.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7ef",
+  "theme_color": "#a94717",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Salles",
+      "short_name": "Salles",
+      "url": "./member-home.html",
+      "description": "Ouvrir le catalogue des salles"
+    },
+    {
+      "name": "Mes réservations",
+      "short_name": "Réservations",
+      "url": "./member-reservations.html",
+      "description": "Voir mes réservations à venir"
+    },
+    {
+      "name": "Organisation",
+      "short_name": "Organisation",
+      "url": "./supervisor-home.html",
+      "description": "Ouvrir l'espace superviseur"
+    }
+  ],
+  "icons": [
+    {
+      "src": "./lokyde.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./lokyde.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
